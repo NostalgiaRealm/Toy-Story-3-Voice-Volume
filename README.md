@@ -65,6 +65,8 @@ cargo build --release   # or ./build-release.sh for Linux + Windows builds
 | `tools-py/ts3save.py` | Save-file helpers (CMP1 container, lookup2 hash) |
 | `re/tools/` | Reverse-engineering helpers: signature check (`checksigs.py`), call/string reference finders, `.dct` and Lua 5.1 bytecode readers, Ghidra headless decompile script |
 
+| `docs/` | [RE-NOTES.md](docs/RE-NOTES.md): how the mod hooks the game; [FORMAT.md](docs/FORMAT.md): profile save format |
+
 No game files are included. The reverse-engineering scripts need your own
 copy of the game.
 
