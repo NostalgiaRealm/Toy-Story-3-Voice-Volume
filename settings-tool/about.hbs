@@ -1,0 +1,18 @@
+Third-party software in TS3Settings
+===================================
+
+TS3Settings (Linux and Windows builds) is linked with the Rust crates below.
+Each license text is followed by the crates it applies to.
+
+Overview:
+{{#each overview}}  {{name}} ({{count}} crates)
+{{/each}}
+{{#each licenses}}
+==============================================================================
+{{{name}}} ({{id}})
+Used by:
+{{#each used_by}}  {{crate.name}} {{crate.version}}  {{#if crate.repository}}{{crate.repository}}{{/if}}
+{{/each}}
+------------------------------------------------------------------------------
+{{{text}}}
+{{/each}}

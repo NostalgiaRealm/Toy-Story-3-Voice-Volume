@@ -1,0 +1,14 @@
+# Only the project's own source is published. Game files (exe, assets,
+# saves), the Ghidra project, decompiled game code and builds stay local.
+/build/
+/dist/
+/test-backup/
+/settings-tool/target/
+/re/bin/
+/re/ghidra/
+/re/decomp/
+/re/orig/
+/re/fmod/
+/re/save/
+__pycache__/
+*.pyc
